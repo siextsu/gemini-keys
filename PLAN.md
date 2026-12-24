@@ -42,4 +42,4 @@ Gemini di Brave/Firefox (Linux Mint Cinnamon, X11). Di luar kotak prompt,
 
 ## Next step
 - [ ] Verifikasi cepat di Brave dengan membuka tab Gemini (opsional).
-- [ ] Upload project ke repository GitHub `siextsu/gemini-keys`.
+- [x] Upload project ke repository GitHub `siextsu/gemini-keys`.
